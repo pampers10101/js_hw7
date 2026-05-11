@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+        #field {
+            position: relative;
+            width: 1000px;
+            height: 700px;
+            background-color: green;
+            cursor: pointer;
+            overflow: hidden;
+        }
+        #ball {
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            background-color: rgb(46, 44, 44);
+            border-radius: 50%;
+            left: 450px;
+            top: 300px;
+            transition: left 0.5s ease, top 0.5s ease;
+        }
+    </style>
+</head>
+<body>
+    <div id="field">
+        <div id="ball"></div>
+    </div>
+    <script src="hw2.js"></script>
+</body>
+</html>
